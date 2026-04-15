@@ -1,95 +1,11 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-<meta charset="UTF-8">
-<title>To-Do List CSS Only</title>
+    <meta charset="UTF-8">
+    <title>To-Do List CSS Only</title>
 
-<style>
-
-/* Reset básico */
-body {
-    font-family: Arial, sans-serif;
-    background: #f4f4f4;
-    padding: 20px;
-}
-
-/* Container principal */
-.container {
-    max-width: 500px;
-    margin: auto;
-    background: white;
-    padding: 20px;
-    border-radius: 10px;
-}
-
-/* Campo de entrada */
-input[type="text"] {
-    width: 70%;
-    padding: 10px;
-}
-
-/* Seletor de prioridade */
-select {
-    padding: 10px;
-}
-
-/* Botão (fake, sem JS) */
-button {
-    padding: 10px;
-    background: #3498db;
-    color: white;
-    border: none;
-    cursor: pointer;
-}
-
-/* Lista */
-ul {
-    list-style: none;
-    padding: 0;
-}
-
-/* Item da tarefa */
-li {
-    padding: 10px;
-    margin-top: 10px;
-    background: #eee;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    border-radius: 5px;
-}
-
-/* Checkbox escondido */
-input[type="checkbox"] {
-    display: none;
-}
-
-/* Texto da tarefa */
-.label-text {
-    flex: 1;
-    margin-left: 10px;
-}
-
-/* Quando marcado (tarefa concluída) */
-input[type="checkbox"]:checked + label .label-text {
-    text-decoration: line-through;
-    color: gray;
-}
-
-/* Prioridades */
-.alta {
-    border-left: 5px solid red;
-}
-
-.media {
-    border-left: 5px solid orange;
-}
-
-.baixa {
-    border-left: 5px solid green;
-}
-
-</style>
+    <!-- Importando o CSS externo -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -97,42 +13,30 @@ input[type="checkbox"]:checked + label .label-text {
 <div class="container">
     <h2>To-Do List</h2>
 
-    <!-- Campo de entrada (visual apenas) -->
+    <!-- Campo de entrada (visual) -->
     <input type="text" placeholder="Digite a tarefa...">
-    
-    <!-- Seletor de prioridade -->
+
+    <!-- Prioridade (visual) -->
     <select>
         <option>Alta</option>
         <option>Média</option>
         <option>Baixa</option>
     </select>
 
-    <button>Adicionar</button>
+    <!-- Botões simulando adicionar -->
+    <div class="botoes">
+        <a href="#add1">Adicionar</a>
+    </div>
+
+    <!-- Âncora -->
+    <div id="add1"></div>
 
     <ul>
 
-        <!-- Tarefa 1 -->
-        <li class="alta">
+        <!-- Tarefa -->
+        <li class="tarefa alta">
             <input type="checkbox" id="t1">
-            <label for="t1">
-                <span class="label-text">Estudar CSS</span>
-            </label>
-        </li>
-
-        <!-- Tarefa 2 -->
-        <li class="media">
-            <input type="checkbox" id="t2">
-            <label for="t2">
-                <span class="label-text">Fazer exercício</span>
-            </label>
-        </li>
-
-        <!-- Tarefa 3 -->
-        <li class="baixa">
-            <input type="checkbox" id="t3">
-            <label for="t3">
-                <span class="label-text">Assistir aula</span>
-            </label>
+            <label for="t1">Estudar CSS</label>
         </li>
 
     </ul>

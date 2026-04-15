@@ -1,0 +1,75 @@
+/* Reset básico */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    padding: 20px;
+}
+
+/* Container */
+.container {
+    max-width: 500px;
+    margin: auto;
+    background: #d1d1d1;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Inputs */
+input[type="text"], select {
+    padding: 10px;
+    margin-top: 10px;
+    width: 70%;
+}
+
+/* Botão fake */
+.botoes a {
+    padding: 10px;
+    background: #3498db;
+    color: #fff;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+/* Lista */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* Tarefa */
+.tarefa {
+    background: #eee;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* Checkbox escondido */
+input[type="checkbox"] {
+    display: none;
+}
+
+/* Cursor */
+label {
+    cursor: pointer;
+}
+
+/* Concluir tarefa */
+input:checked + label {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Prioridades */
+.alta {
+    border-left: 5px solid red;
+}
+
+.media {
+    border-left: 5px solid orange;
+}
+
+.baixa {
+    border-left: 5px solid green;
+}
