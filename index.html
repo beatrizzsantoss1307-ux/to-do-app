@@ -2,45 +2,43 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <title>To-Do List CSS Only</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
 
-    <!-- Importando o CSS externo -->
+    <!-- CSS externo -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
 <div class="container">
+
     <h2>To-Do List</h2>
 
-    <!-- Campo de entrada (visual) -->
-    <input type="text" placeholder="Digite a tarefa...">
+    <!-- Campo de entrada -->
+    <input 
+        type="text" 
+        id="tarefa" 
+        placeholder="Digite uma tarefa..."
+    >
 
-    <!-- Prioridade (visual) -->
-    <select>
-        <option>Alta</option>
-        <option>Média</option>
-        <option>Baixa</option>
+    <!-- Seletor de prioridade -->
+    <select id="prioridade">
+        <option value="alta">Alta</option>
+        <option value="media">Média</option>
+        <option value="baixa">Baixa</option>
     </select>
 
-    <!-- Botões simulando adicionar -->
-    <div class="botoes">
-        <a href="#add1">Adicionar</a>
-    </div>
+    <!-- Botão adicionar -->
+    <button id="btnAdicionar">Adicionar</button>
 
-    <!-- Âncora -->
-    <div id="add1"></div>
+    <!-- Lista de tarefas -->
+    <ul id="lista"></ul>
 
-    <ul>
-
-        <!-- Tarefa -->
-        <li class="tarefa alta">
-            <input type="checkbox" id="t1">
-            <label for="t1">Estudar CSS</label>
-        </li>
-
-    </ul>
 </div>
+
+<!-- JavaScript no final (boa prática) -->
+<script src="script.js"></script>
 
 </body>
 </html>
